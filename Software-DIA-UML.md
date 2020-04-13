@@ -26,4 +26,6 @@
 
 ### Funciones Básicas del uso de Software DIA-UML
 
-* 
+* Permite demostrar un código de forma gráfica
+* Se pueden construir diagramas de flujo, lo que permitiría dar a entender de forma más clara el como se ejecuta el código.
+* Se puede utilizar para dibujar diferentes tipos de diagramas.
